@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=677b73aa-9f7d-4f4e-aa30-37478d4c57da
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison De Paris | French Restaurant &amp; Café, Sheikh Zayed</title>
+<meta name="description" content="Parisian breakfasts, fresh pasta and famous desserts with live piano in the evenings at Arkan Plaza, Sheikh Zayed. Rated 4.8 on Google.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maison De Paris | French Restaurant &amp; Café, Sheikh Zayed">
+<meta property="og:description" content="Parisian breakfasts, fresh pasta and famous desserts with live piano in the evenings at Arkan Plaza, Sheikh Zayed. Rated 4.8 on Google.">
+<meta property="og:url" content="https://legnamoon.github.io/maison-de-paris-demo/">
+<meta property="og:image" content="https://legnamoon.github.io/maison-de-paris-demo/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23173f35%22/%3E%3Ctext x=%2232%22 y=%2245%22 font-family=%22Georgia,serif%22 font-size=%2234%22 font-weight=%22700%22 fill=%22%23fff%22 text-anchor=%22middle%22%3EMP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fbfaf7,#0f1f1a);--ink:light-dark(#16231e,#eef1ec);--soft:light-dark(#55625c,#b4c0b9);
+ --green:#173f35;--green2:light-dark(#e6eee9,#16302a);--rouge:#d94358;--card:light-dark(#fff,#15302a);--line:light-dark(#dfe5e1,#25443b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,6vw,46px)}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.demo{background:var(--rouge);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+.logo{font-family:"Playfair Display",serif;font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap}
+.logo small{display:block;font:italic 500 12px "Playfair Display",serif;opacity:.8;margin-top:-2px}
+.links{display:flex;gap:20px}.links a{text-decoration:none;font-size:15px;opacity:.9}
+@media(max-width:760px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;white-space:nowrap}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--rouge);outline-offset:2px}
+.b-rouge{background:var(--rouge);color:#fff}.b-line{border-color:currentColor}
+.b-white{background:#fff;color:var(--green)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:48px 56px}
+.hero h1{font-size:clamp(44px,8vw,76px)}
+.hero h1 i{display:block;font-size:.42em;font-weight:500;margin-top:10px;opacity:.85}
+.hero p{font-size:18px;max-width:34ch;opacity:.92;margin:20px 0 26px}
+.rate{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px;margin-bottom:22px}
+.stars{color:#ffcf5a;letter-spacing:2px;font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.heroimg{position:relative;aspect-ratio:1/1;border-radius:200px 200px 20px 20px;overflow:hidden;border:6px solid #fff}
+.tag{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--green);border-radius:14px;padding:8px 14px;font-size:14px;font-weight:600}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:32px 40px;gap:28px}.heroimg{order:-1;aspect-ratio:4/3.4;border-radius:160px 160px 18px 18px}}
+.facts{border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:22px}
+.facts div{font-size:14px;color:var(--soft)}.facts b{display:block;font-size:18px;color:var(--ink);font-weight:600}
+@media(max-width:760px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+section{padding-block:72px}
+.lead{color:var(--soft);max-width:60ch;margin:12px 0 32px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.dish figure{margin:0;aspect-ratio:4/3}
+.dish div{padding:16px 18px 20px}.dish h3{font-size:22px}.dish p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.price{color:var(--rouge);font-weight:600;font-size:15px;margin-top:8px!important}
+.specials{background:var(--green2)}
+.sp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.sp{grid-template-columns:1fr}}
+.spc{background:var(--green);color:#fff;border-radius:18px;padding:26px}
+.spc h3{font-size:26px}.spc p{margin:10px 0 0;opacity:.9}
+.spc .when{color:#ffd1d8;font-weight:600;font-size:14px;margin-top:14px}
+.board{margin-top:24px;border-radius:18px;overflow:hidden;border:1px solid var(--line);max-height:320px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(76%,320px);aspect-ratio:3/4;margin:0;border-radius:18px;overflow:hidden;scroll-snap-align:start;position:relative}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:4px 10px;border-radius:10px}
+.galhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px;margin-bottom:24px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.reviews{background:var(--green);color:#fff}
+.score{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:18px 0 34px}
+.score b{font:700 clamp(64px,12vw,96px)/1 "Playfair Display",serif}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:4px 12px;font-size:14px}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.rv{grid-template-columns:1fr}}
+blockquote{margin:0;background:rgba(255,255,255,.07);border-radius:18px;padding:24px;font-size:17px}
+blockquote footer{margin-top:14px;font-size:14px;opacity:.8}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+dl{margin:24px 0 0;display:grid;gap:18px}dt{font-size:14px;color:var(--soft)}dd{margin:0;font-size:18px;font-weight:500}
+.mapcard{background:var(--green);color:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:320px;
+ background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 38px),repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 38px)}
+.pin{width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rouge);display:grid;place-items:center}
+.pin::after{content:"";width:18px;height:18px;border-radius:50%;background:#fff}
+.mapcard h3{font-size:28px}
+.mapcard .cta .btn{flex:1}
+footer.site{background:#0c211b;color:#c9d6cf;font-size:14px;padding:28px 0 96px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:10px;padding:10px 14px;background:var(--bg);border-top:1px solid var(--line)}
+.bar .btn{flex:1}
+@media(max-width:760px){.bar{display:flex}}
+</style>
+</head>
+<body>
+<div class="demo">Demo concept for Maison De Paris. Not the restaurant's official website.</div>
+<nav><div class="wrap">
+ <a class="logo" href="#top">Maison De Paris<small>Restaurant et Café</small></a>
+ <div class="links"><a href="#menu">Menu</a><a href="#photos">Photos</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+ <a class="btn b-rouge" href="tel:+201222364999">Call</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <div class="rate"><span class="stars">★★★★★</span><span><b>4.8</b> from 3,024 Google reviews</span></div>
+  <h1>Maison De Paris<i>A French café and restaurant in Sheikh Zayed</i></h1>
+  <p>Parisian breakfasts, fresh pasta, steaks and famous desserts, served with live piano in the evenings at Arkan Plaza.</p>
+  <div class="cta">
+   <a class="btn b-white" href="tel:+201222364999">Book a table</a>
+   <a class="btn b-line" href="https://www.google.com/maps/search/?api=1&query=Maison+De+Paris+Arkan+Plaza+Sheikh+Zayed">Get directions</a>
+  </div>
+ </div>
+ <div class="heroimg"><img src="img/breakfast.jpg" alt="Breakfast spread with croissants, eggs, crêpes and fresh juice on Maison De Paris plates"><span class="tag">Open today until 11:30 PM</span></div>
+</div></header>
+
+<div class="facts"><div class="wrap">
+ <div><b>Dine-in</b>Elegant Parisian décor</div>
+ <div><b>Takeaway</b>Macaroon boxes and more</div>
+ <div><b>Delivery</b>Order to your door</div>
+ <div><b>Live music</b>Pianist in the evenings</div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+ <h2>From our kitchen</h2>
+ <p class="lead">A few of the dishes guests photograph most. Ask for the full menu at your table or call ahead.</p>
+ <div class="grid" id="dishes"></div>
+</div></section>
+
+<section class="specials"><div class="wrap">
+ <h2>House specials</h2>
+ <p class="lead">Straight from our menu board.</p>
+ <div class="sp" id="specials"></div>
+ <div class="board"><img src="img/menu-board.jpg" alt="Maison De Paris menu board listing High Tea, Saturday Brunch and new desserts"></div>
+</div></section>
+
+<section id="photos"><div class="wrap">
+ <div class="galhead"><h2>Photos</h2><div class="arrows"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div></div>
+ <div class="gal" id="gal" tabindex="0" aria-label="Photo gallery"></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <h2>What guests say</h2>
+ <div class="score"><b>4.8</b><div><div class="stars">★★★★★</div>3,024 reviews on Google</div>
+  <div class="chips"><span>Classy service</span><span>Pianist</span><span>Live music</span><span>Shisha</span></div></div>
+ <div class="rv" id="rv"></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <div>
+  <h2>Visit us</h2>
+  <dl>
+   <dt>Address</dt><dd>Arkan Plaza, El-Bostan, First Al Sheikh Zayed, Giza 12544</dd>
+   <dt>Hours</dt><dd>Open daily until 11:30 PM</dd>
+   <dt>Phone</dt><dd><a href="tel:+201222364999">012 22364999</a></dd>
+   <dt>Saturday brunch</dt><dd>Live entertainment from 7 to 9 PM. Call to book.</dd>
+  </dl>
+ </div>
+ <div class="mapcard">
+  <div class="pin" aria-hidden="true"></div>
+  <div><h3>Arkan Plaza, Sheikh Zayed</h3><p>Plus code 2293+QR First Al Sheikh Zayed</p></div>
+  <div class="cta"><a class="btn b-white" href="https://www.google.com/maps/search/?api=1&query=Maison+De+Paris+Arkan+Plaza+Sheikh+Zayed">Open in Google Maps</a><a class="btn b-line" href="tel:+201222364999">Call 012 22364999</a></div>
+ </div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+ <span>© Maison De Paris, Sheikh Zayed</span>
+ <span>Demo photos by Google Maps reviewers</span>
+</div></footer>
+
+<div class="bar"><a class="btn b-rouge" href="tel:+201222364999">Call</a><a class="btn b-line" href="https://www.google.com/maps/search/?api=1&query=Maison+De+Paris+Arkan+Plaza+Sheikh+Zayed">Directions</a></div>
+
+<script>
+{
+const dishes=[
+ ['breakfast','Parisian breakfast','Croissants, eggs your way, cold cuts, jams and fresh orange juice.'],
+ ['linguine','Linguine mushroom','Creamy mushroom sauce with parmesan.'],
+ ['burrata','Burrata salad','Fresh burrata, rocket, tomatoes, walnuts and pesto.'],
+ ['pizza','Pepperoni pizza','Stone-baked crust, generous pepperoni.'],
+ ['burger','Crispy chicken burger','Served with golden fries and dip.'],
+ ['tarte','Tarte tatin','Caramelised apple with vanilla ice cream.'],
+ ['crepe','Chocolate crêpe','Warm crêpe under a rich chocolate drizzle.'],
+ ['waffle','Bubble waffle','With ice cream, fresh fruit and caramel.'],
+];
+const specials=[
+ ['High Tea','Our signature pairing of finger food and tea, served on a tiered tower.','Afternoons'],
+ ['Saturday Brunch','A Saturday must, with live entertainment from 7 to 9 PM. Call 012 22364999 to book your table.','Every Saturday'],
+ ['Le Caire breakfast','Egyptian breakfast with French flair: foul, ta\'ameya, feta with tomatoes, baladi bread, halawa and more.','Breakfast'],
+ ['Oreo Madness','New on our dessert menu.','L.E. 195++'],
+ ['Pistachio éclair','New on our dessert menu.','L.E. 135++'],
+ ['Macaroon box','Available for takeaway.','L.E. 275++'],
+];
+const photos=[['breakfast','Breakfast for two'],['tarte','Tarte tatin'],['mango','Brûléed mango'],['burrata','Burrata salad'],['waffle','Bubble waffle'],['linguine','Linguine mushroom'],['crepe','Chocolate crêpe'],['pizza','Pepperoni pizza'],['burger','Chicken burger']];
+const reviews=[
+ ['This place is amazing. We had a fantastic dinner here and will definitely be back. The flat bread was full of flavor and cooked just right, and the atmosphere felt welcoming without being noisy or rushed.','Heba Salem, Local Guide'],
+ ['The food is genuinely out of this world! Everything was absolutely delicious, and the desserts? They\'re on a whole different level!','Youssef, Local Guide'],
+ ['A charming French-inspired café and restaurant with distinctive, elegant décor and a lovely atmosphere. I tried the coffee, breakfast, and desserts.','Eman Alshammari, Local Guide'],
+];
+const $=id=>document.getElementById(id);
+$('dishes').innerHTML=dishes.map(([i,t,d])=>`<article class="dish"><figure><img loading="lazy" src="img/${i}.jpg" alt="${t}"></figure><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+$('specials').innerHTML=specials.map(([t,d,w])=>`<div class="spc"><h3>${t}</h3><p>${d}</p><p class="when">${w}</p></div>`).join('');
+$('gal').innerHTML=photos.map(([i,c])=>`<figure><img loading="lazy" src="img/${i}.jpg" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('');
+$('rv').innerHTML=reviews.map(([q,a])=>`<blockquote>“${q}”<footer>${a} · ★★★★★</footer></blockquote>`).join('');
+const g=$('gal'),step=d=>g.scrollBy({left:d*g.firstElementChild.offsetWidth*1.05,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+}
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="677b73aa-9f7d-4f4e-aa30-37478d4c57da" data-app-host="app.netlify.com" data-account-tier="free"></script>
